@@ -251,3 +251,5 @@ __pycache__/
 .playwright-mcp
 .megamemory
 .openclaude/
+/cache
+/project.local.yml
