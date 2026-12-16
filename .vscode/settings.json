@@ -1,6 +1,9 @@
 {
+  "platformio-ide.intelliSenseEngine": "clangd",
+  "scm.compactFolders": false,
   "workbench.colorCustomizations": {},
   "window.titleBarStyle": "custom",
+  "window.commandCenter": true,
   "mdb.mcp.server": "autoStartEnabled",
   "database-client.autoSync": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
@@ -9,14 +12,12 @@
   "editor.formatOnSave": true,
   "notebook.formatOnCellExecution": true,
   "notebook.formatOnSave.enabled": true,
-  "diffEditor.ignoreTrimWhitespace": true,
+  "diffEditor.ignoreTrimWhitespace": false,
   "sonarlint.focusOnNewCode": false,
   "git.autofetch": true,
   "liveshare.allowGuestDebugControl": true,
   "liveshare.anonymousGuestApproval": "accept",
   "redhat.telemetry.enabled": true,
-  "gitlens.ai.model": "vscode",
-  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
   "explorer.confirmDragAndDrop": false,
   "git.confirmSync": false,
   "workbench.editor.enablePreview": false,
@@ -37,24 +38,95 @@
   "workbench.browser.openLocalhostLinks": true,
   "workbench.browser.showInTitleBar": true,
   "workbench.browser.enableChatTools": true,
-  "[latex]": {
-    "editor.defaultFormatter": "James-Yu.latex-workshop",
-    "editor.formatOnSave": true
+  "json.schemaDownload.enable": false,
+  "editor.fontSize": 14,
+  "scm.defaultViewMode": "list",
+  "claudeCode.enableNewConversationShortcut": true,
+  "chatgpt.followUpQueueMode": "queue",
+  "workbench.editorAssociations": {
+    "{git,gitlens,conflictResolution,vscode-local-history}:/**/*.tc.json": "default",
+    "{git,gitlens,conflictResolution,vscode-local-history}:/**/*.{asl.json,asl.yaml,asl.yml}": "default",
+    "*.md": "default",
+    "*.png": "imagePreview.previewEditor",
+    "*.excalidraw.png": "editor.excalidraw",
+    "*.pdf": "pdf.preview"
   },
-  "latex-workshop.formatting.latex": "latexindent",
-  // No local TeX: latexindent runs via `docker run` in the image the pre2 repo's
-  // `docker compose build` makes (its Dockerfile installs latexindent).
-  "latex-workshop.docker.enabled": true,
-  "latex-workshop.docker.image.latex": "pre2-latex-interview-questions",
-  // \item body = one indent level (latexindent's default is 6 spaces);
-  // -g /dev/null = no indent.log left next to the file.
-  "latex-workshop.formatting.latexindent.args": [
-    "-g",
-    "/dev/null",
-    "%TMPFILE%",
-    "-y=defaultIndent: '%INDENT%',indentRules:item: '%INDENT%'"
+  "[terraform]": {
+    "editor.defaultFormatter": "hashicorp.terraform"
+  },
+  "makefile.configureOnOpen": true,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "[markdown]": {
+    "editor.defaultFormatter": "DavidAnson.vscode-markdownlint"
+  },
+  "workbench.colorTheme": "MD Reader Dark",
+  "yaml.customTags": [
+    "!Ref scalar",
+    "!Sub scalar",
+    "!Sub sequence",
+    "!GetAtt scalar",
+    "!GetAtt sequence",
+    "!GetAZs scalar",
+    "!Select scalar",
+    "!Select sequence",
+    "!Split sequence",
+    "!Join sequence",
+    "!Cidr scalar",
+    "!Cidr sequence",
+    "!FindInMap sequence",
+    "!ImportValue scalar",
+    "!Base64 scalar",
+    "!If sequence",
+    "!Equals sequence",
+    "!And sequence",
+    "!Or sequence",
+    "!Not sequence",
+    "!Condition scalar"
   ],
-  // Docker mode would also run latexmk on every save; the compose watchers
-  // already build the PDFs.
+  "aws.cloudformation.telemetry.enabled": true,
+  "yaml.schemaStore.enable": false,
+  "aws.cloudformation.diagnostics.cfnGuard.enabled": false,
+  "colab.logging.level": "error",
+  "colab.serverMounting": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  },
+  "yaml.disableSchemaDetection": [
+    "**/.github/workflows/*.yml",
+    "**/.github/workflows/*.yaml",
+    "**/.gitea/workflows/*.yml",
+    "**/.gitea/workflows/*.yaml",
+    "**/.forgejo/workflows/*.yml",
+    "**/.forgejo/workflows/*.yaml"
+  ],
+  "files.exclude": {
+    "**/.git": false,
+    "**/.svn": false,
+    "**/.hg": false,
+    "**/.DS_Store": false,
+    "**/Thumbs.db": false,
+    "**/*.crswap": false
+  },
+  "gitlens.advanced.messages": {
+    "suppressIntegrationRequestFailed500Warning": true
+  },
+  "vs-kubernetes": {
+    "vscode-kubernetes.minikube-path-mac": "/Users/mayankgupta/.vs-kubernetes/tools/minikube/darwin-arm64/minikube"
+  },
+  "claudeCode.hideOnboarding": true,
+  "localbridge.ngrok.enabled": true,
+  "localbridge.ngrok.domain": "",
+  "localbridge.public.provider": "ngrok",
+  "explorer.confirmPasteNative": false,
+  "gitlens.gitCommands.skipConfirmations": [
+    "fetch:command",
+    "stash-push:command",
+    "stash-apply:command"
+  ],
+  "editor.accessibilitySupport": "on",
+  "security.promptForLocalFileProtocolHandling": false,
+  "workbench.editor.empty.hint": "hidden",
   "latex-workshop.latex.autoBuild.run": "never"
 }
