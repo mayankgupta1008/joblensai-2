@@ -1,0 +1,60 @@
+{
+  "workbench.colorCustomizations": {},
+  "window.titleBarStyle": "custom",
+  "mdb.mcp.server": "autoStartEnabled",
+  "database-client.autoSync": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.wordWrap": "on",
+  "editor.mouseWheelZoom": true,
+  "editor.formatOnSave": true,
+  "notebook.formatOnCellExecution": true,
+  "notebook.formatOnSave.enabled": true,
+  "diffEditor.ignoreTrimWhitespace": true,
+  "sonarlint.focusOnNewCode": false,
+  "git.autofetch": true,
+  "liveshare.allowGuestDebugControl": true,
+  "liveshare.anonymousGuestApproval": "accept",
+  "redhat.telemetry.enabled": true,
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "explorer.confirmDragAndDrop": false,
+  "git.confirmSync": false,
+  "workbench.editor.enablePreview": false,
+  "chat.checkpoints.showFileChanges": true,
+  "chat.editor.wordWrap": "on",
+  "chat.edits2.enabled": true,
+  "chat.mcp.assisted.nuget.enabled": true,
+  "chat.mcp.gallery.enabled": true,
+  "chat.renderRelatedFiles": true,
+  "chat.useNestedAgentsMdFiles": true,
+  "inlineChat.enableV2": true,
+  "explorer.confirmDelete": false,
+  "workbench.iconTheme": "material-icon-theme",
+  "security.workspace.trust.untrustedFiles": "open",
+  "editor.formatOnType": true,
+  "claudeCode.preferredLocation": "panel",
+  "git.ignoreRebaseWarning": true,
+  "workbench.browser.openLocalhostLinks": true,
+  "workbench.browser.showInTitleBar": true,
+  "workbench.browser.enableChatTools": true,
+  "[latex]": {
+    "editor.defaultFormatter": "James-Yu.latex-workshop",
+    "editor.formatOnSave": true
+  },
+  "latex-workshop.formatting.latex": "latexindent",
+  // No local TeX: latexindent runs via `docker run` in the image the pre2 repo's
+  // `docker compose build` makes (its Dockerfile installs latexindent).
+  "latex-workshop.docker.enabled": true,
+  "latex-workshop.docker.image.latex": "pre2-latex-interview-questions",
+  // \item body = one indent level (latexindent's default is 6 spaces);
+  // -g /dev/null = no indent.log left next to the file.
+  "latex-workshop.formatting.latexindent.args": [
+    "-g",
+    "/dev/null",
+    "%TMPFILE%",
+    "-y=defaultIndent: '%INDENT%',indentRules:item: '%INDENT%'"
+  ],
+  // Docker mode would also run latexmk on every save; the compose watchers
+  // already build the PDFs.
+  "latex-workshop.latex.autoBuild.run": "never"
+}
