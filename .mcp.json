@@ -186,6 +186,12 @@
         "--kubeconfig",
         "/Users/mayankgupta/.kube/config"
       ]
+    },
+    "docker-mcp": {
+      "type": "stdio",
+      "command": "docker",
+      "args": ["mcp", "gateway", "run", "--profile", "profile"],
+      "env": {}
     }
   }
 }
